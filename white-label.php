@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: DSS_White label
+ * Plugin Name: DSS Themes
  * Description: Renombra items del dashboard y personaliza la apariencia del tema.
  * Version: 1.2
  * Author: DSS NETWORK - Víctor Torres Ortiz
